@@ -1,0 +1,18 @@
+# Data from P300-based Neurofeedback Training for Attention Enhancement with 4 EEG Electrodes
+
+Data from P300-based Neurofeedback Training for Attention Enhancement with 4 EEG Electrodes (raw EEG).
+
+Source: https://doi.org/10.5281/zenodo.13871218 (CC-BY-4.0).
+Protocol paper: https://doi.org/10.2196/46135.
+
+Participants: 10 participants (sub-01 through sub-10, matching upstream Subject-1 through Subject-10).
+Converted recordings: 100 BrainVision EEG recordings (4.17 hours) from the upstream .mat files (calibration-signals.mat -> task-calib, training-run-1..8-raw.mat -> task-p300speller run-01..08, eval-raw.mat -> task-p300eval).
+Omitted upstream files: duplicate OpenViBE .ov recordings, calibration-signal1/2.ov, classifier.cfg, log.txt, and Questionnaire scores.csv.
+Ethics: Ethics approval statement is not included in the upstream Zenodo record (10.5281/zenodo.13871218).
+Units: Channel units are set to n/a because physical voltage units are not explicitly documented in the upstream Zenodo record.
+
+## Ethics Approval
+
+Results This study has been approved by the Maynooth University Ethics Committee (BSRESC-2022-2474456) and is registered on ClinicalTrials.
+
+Source: https://doi.org/10.2196/46135 (PMC10357369)

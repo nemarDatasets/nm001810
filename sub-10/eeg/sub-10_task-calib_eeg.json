@@ -1,0 +1,10 @@
+{
+  "TaskName": "calib",
+  "SamplingFrequency": 500.0,
+  "PowerLineFrequency": 50,
+  "EEGChannelCount": 16,
+  "EEGReference": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 279.392,
+  "SoftwareFilters": "n/a"
+}

@@ -1,0 +1,10 @@
+{
+  "TaskName": "p300speller",
+  "SamplingFrequency": 500.0,
+  "PowerLineFrequency": 50,
+  "EEGChannelCount": 4,
+  "EEGReference": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 109.248,
+  "SoftwareFilters": "n/a"
+}

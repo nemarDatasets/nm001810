@@ -1,0 +1,25 @@
+{
+  "Name": "Data from P300-based Neurofeedback Training for Attention Enhancement with 4 EEG Electrodes",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Noble, Sandra-Carina",
+    "Ward, Tomas",
+    "Ringwood, John"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5281/zenodo.13871218",
+      "DOI": "10.5281/zenodo.13871218",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.2196/46135"
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Results This study has been approved by the Maynooth University Ethics Committee (BSRESC-2022-2474456) and is registered on ClinicalTrials. (Source: https://doi.org/10.2196/46135 (PMC10357369))"
+  ]
+}
