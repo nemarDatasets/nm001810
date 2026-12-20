@@ -1,2 +1,7 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-20
+  - Fixed EthicsApprovals (removed the "Results " prefix artifact) and the README ethics section; the README ethics section now matches EthicsApprovals, without the missing-statement claim.
+  - Added exact counts to the README: 10 subjects, 0 sessions, 100 BrainVision recordings at 500 Hz, and per-group channel counts (16 for task-calib, 4 for task-p300speller and task-p300eval).
+  - Added a Directory layout section and the derivatives/neuralreport folder.
+  - Changed participants.tsv line endings from CRLF to LF.
+1.0.0	2026-12-17
   - Initial BIDS conversion from Zenodo 10.5281/zenodo.13871218.
