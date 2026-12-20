@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from P300-based Neurofeedback Training for Attention Enhancement with 4 EEG Electrodes",
+  "description": "EEG recordings from 10 participants who completed P300-based neurofeedback training aimed at enhancing attention, using a reduced 4-electrode montage (Pz, POz, P7, P8). Each participant has one 16-channel calibration recording, eight P300 speller training runs, and one evaluation recording, for 100 BrainVision recordings in total (about 4.17 hours at 500 Hz). The data are a BIDS conversion of the upstream Zenodo deposit.",
+  "methods_description": "EEG was recorded at 500 Hz. Calibration recordings used 16 channels (FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, P7, P8, POz, O1, Oz, O2). Eight P300 speller training runs and an evaluation recording used 4 channels (Pz, POz, P7, P8). The upstream .mat files were converted to BrainVision format.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Noble, Sandra-Carina": {
       "orcid": "0000-0002-0649-5441"
@@ -12,6 +17,33 @@
       "orcid": "0000-0003-0395-7943"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "P300"
+    },
+    {
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "P300 speller"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.13871218",
@@ -34,14 +66,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from P300-based Neurofeedback Training for Attention Enhancement with 4 EEG Electrodes",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "183 MB (240 files)"
   ],
@@ -52,30 +81,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Raw EEG recordings from 10 participants who took part in P300-based neurofeedback training aimed at enhancing attention, recorded with only 4 EEG electrodes. The dataset includes calibration, eight P300 speller training runs, and an evaluation session per participant, converted to BIDS in BrainVision format. It supports research on adaptive P300 brain-computer interfaces and attention training.",
-  "methods_description": "Each participant completed a calibration recording, eight P300 speller training runs, and an evaluation recording using a 4-electrode EEG setup. The 100 recordings (4.17 hours in total) were converted from the upstream .mat files to BrainVision format.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "P300"
-    },
-    {
-      "term": "Neurofeedback",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    },
-    {
-      "term": "brain-computer interface"
-    }
-  ],
-  "source_hash": "ef407c7de1bc8334419cff5ba893f1c6f8ab92eca77e55057588e1a80185ea01"
+  "source_hash": "431a6a18689752611b726c883f580dcf6ccb6a58c03a7651461e885a090bcb84"
 }
