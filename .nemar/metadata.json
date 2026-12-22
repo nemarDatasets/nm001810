@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from P300-based Neurofeedback Training for Attention Enhancement with 4 EEG Electrodes",
-  "description": "EEG recordings from 10 participants who completed P300-based neurofeedback training aimed at enhancing attention, using a reduced 4-electrode montage (Pz, POz, P7, P8). Each participant has one 16-channel calibration recording, eight P300 speller training runs, and one evaluation recording, for 100 BrainVision recordings in total (about 4.17 hours at 500 Hz). The data are a BIDS conversion of the upstream Zenodo deposit.",
-  "methods_description": "EEG was recorded at 500 Hz. Calibration recordings used 16 channels (FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, P7, P8, POz, O1, Oz, O2). Eight P300 speller training runs and an evaluation recording used 4 channels (Pz, POz, P7, P8). The upstream .mat files were converted to BrainVision format.",
+  "description": "EEG recordings from ten participants who took part in a P300-based neurofeedback training protocol designed to enhance attention. Each participant completed a 16-channel calibration recording, eight P300 speller training runs, and an evaluation recording, with the training and evaluation runs recorded from four electrodes (Pz, POz, P7, P8). The data are converted to BIDS from the original Zenodo deposit as BrainVision files sampled at 500 Hz.",
+  "methods_description": "Calibration recordings used 16 EEG channels. The eight P300 speller runs and the evaluation recording used 4 EEG channels (Pz, POz, P7, P8). All data were sampled at 500 Hz and converted from upstream .mat files to BrainVision format. In total there are 100 recordings, about 4.17 hours.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,20 +25,13 @@
       "term": "P300"
     },
     {
-      "term": "Neurofeedback",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+      "term": "neurofeedback"
     },
     {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+      "term": "attention"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "P300 speller"
@@ -84,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "431a6a18689752611b726c883f580dcf6ccb6a58c03a7651461e885a090bcb84"
+  "source_hash": "4b1cb60c0822698a0dd87fe727e1a741fc23d2dd3a320e53092f2821d4c70d90"
 }
